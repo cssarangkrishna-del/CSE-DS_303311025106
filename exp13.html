@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>JavaScript Events</title>
+</head>
+<body>
+<h2>JavaScript Events</h2>
+<!-- onclick event -->
+<button onclick="showMessage()">Click Me</button>
+<br><br>
+<!-- onmouseover event -->
+<p onmouseover="changeColor(this)">
+ Move your mouse over this text.
+</p>
+<br>
+<!-- onsubmit event -->
+<form onsubmit="submitForm(event)">
+ Name:
+ <input type="text" required>
+ <br><br>
+ <input type="submit" value="Submit">
+</form>
+<script>
+ function showMessage() {
+ alert("Button Clicked!");
+ }
+ function changeColor(element) {
+ element.style.color = "red";
+ }
+ function submitForm(event) {
+ event.preventDefault();
+ alert("Form Submitted Successfully!");
+ }
+</script>
+</body>
+</html>
